@@ -36,6 +36,12 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+          '@context':'https://schema.org','@type':'Organization','@id':'https://www.hengwangyuan.xyz/#organization',
+          name:'Hengwangyuan',url:'https://www.hengwangyuan.xyz/',email:'gantian2718@gmail.com',telephone:'+8619015436877',
+          sameAs:['https://www.instagram.com/hengwangyuan/'],
+          address:{'@type':'PostalAddress',streetAddress:'Xingfu Town, Boxing County',addressLocality:'Binzhou',addressRegion:'Shandong',addressCountry:'CN'}
+        })}}/>
         <Header /><Tracking/>
         <main className="flex-1 pt-16 lg:pt-20">{children}</main>
         <Footer />
