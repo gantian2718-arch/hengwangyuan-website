@@ -1,0 +1,2 @@
+export const metadata={title:'Request a factory quote | Hengwangyuan',description:'Get a quote for bulk purchases and OEM trays.',alternates:{canonical:'/contact'},openGraph:{title:'Request a factory quote',description:'Get a quote for bulk purchases and OEM trays.'}}
+export default function Layout({children}:{children:React.ReactNode}){return children}

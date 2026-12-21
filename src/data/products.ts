@@ -391,9 +391,9 @@ export const products: Product[] = [
     name: '400×600×30mm Aluminum Baking Tray',
     dimensions: '400×600mm',
     type: 'Aluminum',
-    materials: ['201'],
+    materials: ['Aluminum'],
     images: [
-      { material: '201', image: `${BASE}/400x600/aluminum-baking/201_1.png` },
+      { material: 'Aluminum', image: `${BASE}/400x600/aluminum-baking/201_1.png` },
     ],
     description: 'Lightweight aluminum baking tray. 30mm depth. Excellent heat conductivity for even baking.',
   },
@@ -404,9 +404,9 @@ export const products: Product[] = [
     name: '400×600×45mm Aluminum Baking Tray',
     dimensions: '400×600mm',
     type: 'Aluminum',
-    materials: ['201'],
+    materials: ['Aluminum'],
     images: [
-      { material: '201', image: `${BASE}/400x600/aluminum-baking/201_2.png` },
+      { material: 'Aluminum', image: `${BASE}/400x600/aluminum-baking/201_2.png` },
     ],
     description: 'Deep aluminum baking tray. 45mm depth. Perfect for roasting and high-volume baking.',
   },

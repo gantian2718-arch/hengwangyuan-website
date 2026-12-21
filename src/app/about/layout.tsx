@@ -1,0 +1,2 @@
+export const metadata={title:'Inside our tray factory | Hengwangyuan',description:'Explore forming equipment and production in Boxing, Shandong.',alternates:{canonical:'/about'},openGraph:{title:'Inside our tray factory',description:'Explore forming equipment and production in Boxing, Shandong.'}}
+export default function Layout({children}:{children:React.ReactNode}){return children}

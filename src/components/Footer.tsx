@@ -29,7 +29,7 @@ export default function Footer() {
               <li><Link href="/" className="text-sm text-gray-400 hover:text-primary transition-colors">Home</Link></li>
               <li><Link href="/products" className="text-sm text-gray-400 hover:text-primary transition-colors">Products</Link></li>
               <li><Link href="/about" className="text-sm text-gray-400 hover:text-primary transition-colors">About Us</Link></li>
-              <li><Link href="/contact" className="text-sm text-gray-400 hover:text-primary transition-colors">Contact</Link></li>
+              <li><Link href="/contact" className="text-sm text-gray-400 hover:text-primary transition-colors">Contact</Link></li><li><Link className="text-sm text-gray-400" href="/privacy">Privacy</Link></li>
             </ul>
           </div>
 
@@ -48,7 +48,7 @@ export default function Footer() {
                 <svg className="w-4 h-4 text-primary shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
                 </svg>
-                <a href="mailto:gangtian2718@gmail.com" className="hover:text-primary transition-colors">gangtian2718@gmail.com</a>
+                <a href="mailto:gantian2718@gmail.com" className="hover:text-primary transition-colors">gantian2718@gmail.com</a>
               </li>
               <li className="flex items-center gap-2.5">
                 <svg className="w-4 h-4 text-primary shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -70,7 +70,7 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://instagram.com/恒旺源"
+                href="https://instagram.com/hengwangyuan/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 bg-pink-600 hover:bg-pink-500 rounded-md flex items-center justify-center transition-colors"

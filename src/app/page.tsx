@@ -34,57 +34,20 @@ const strengths = [
 export default function HomePage() {
   return (
     <div>
-      {/* Hero Section */}
-      <section className="relative bg-gray-950 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-gray-950 to-black" />
-        <div className="absolute inset-0 opacity-20" style={{
-          backgroundImage: 'radial-gradient(circle at 25% 50%, rgba(200, 164, 92, 0.3) 0%, transparent 50%)',
-        }} />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-36">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 bg-primary/10 border border-primary/20 rounded-full text-primary text-xs font-medium mb-6">
-              <span className="w-1.5 h-1.5 bg-primary rounded-full animate-pulse" />
-              Since 2008 &mdash; Shandong, China
-            </div>
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-tight mb-6">
-              Premium Stainless Steel{' '}
-              <span className="text-primary">Stretch Products</span>
-            </h1>
-            <p className="text-lg sm:text-xl text-gray-400 leading-relaxed mb-8 max-w-xl">
-              Precision deep-drawn commercial kitchen plates & trays. From China&apos;s Kitchen Capital to your business — food-grade quality at factory-direct prices.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <Link
-                href="/products"
-                className="inline-flex items-center gap-2 bg-primary hover:bg-primary-dark text-white font-semibold px-6 py-3 rounded-lg transition-colors"
-              >
-                View Products
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
-              </Link>
-              <a
-                href="https://wa.me/8619015436877"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white font-semibold px-6 py-3 rounded-lg transition-colors"
-              >
-                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347"/>
-                </svg>
-                WhatsApp Inquiry
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Strengths */}
+<section className="bg-[#0c1c24] text-white">
+<div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 items-center px-5 md:px-10 py-10 md:py-16">
+<div><div className="text-[#e7c589] font-semibold text-xs tracking-widest">BOXING, SHANDONG · CHINA</div>
+<h1 className="text-4xl md:text-6xl font-bold tracking-tight mt-5 mb-6">Stainless steel trays for commercial kitchens</h1>
+<p className="text-lg text-slate-300 max-w-lg">Source steamer trays and baking pans in bulk, or send your equipment dimensions for a custom fit.</p>
+<div className="flex flex-wrap gap-3 mt-7"><Link className="bg-[#e7c589] text-black rounded-lg px-5 py-3 font-semibold" href="/products">View trays →</Link><Link className="border border-white/60 rounded-lg px-5 py-3" href="/contact">Get a quote</Link></div></div>
+<Link href="/products/300x400-perforated" className="bg-white rounded-2xl overflow-hidden"><img className="w-full aspect-[1.65] object-contain p-4" src="/images/products/300x400/perforated/304.png" alt="Perforated stainless steel tray"/><div className="flex justify-between bg-[#eaf0f1] p-4 text-gray-900 text-sm font-medium"><span>300 × 400 mm · Perforated tray</span><span>View →</span></div></Link>
+</div></section>
+            {/* Strengths */}
       <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Why Choose Hengwangyuan</h2>
-            <p className="text-gray-500 max-w-xl mx-auto">23 years of expertise in stainless steel stretch forming. We sell by weight — because quality you can measure is quality you can trust.</p>
+            <p className="text-gray-500 max-w-xl mx-auto">Compare material grade, sheet thickness and unit weight when requesting a quote.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {strengths.map((s, i) => (

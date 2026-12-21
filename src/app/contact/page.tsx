@@ -1,18 +1,37 @@
 'use client';
 
-import { Suspense } from 'react';
+import { Suspense,useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 
 function ContactForm() {
   const searchParams = useSearchParams();
   const productParam = searchParams.get('product') || '';
 
+  const [result,setResult]=useState('')
+  if(result==='success')return <p role="status">Thank you. Your inquiry has been submitted. Keep a copy of your specifications for our reply.</p>
+  if(typeof window!=='undefined' && location.hostname==='127.0.0.1' && searchParams.get('received')==='local')return <p>Saved to your local CRM. No email was sent.</p>;
   return (
     <form
-      action="https://formspree.io/f/mqeodjwn"
+      action="https://formspree.io/f/mqeodjwn" onSubmit={async e=>{
+e.preventDefault()
+const local=['127.0.0.1','localhost'].includes(location.hostname)
+const f=e.currentTarget
+const btn=f.querySelector('button')!
+btn.disabled=true
+setResult('sending')
+try{
+ const data=new FormData(f)
+ const r=await fetch(local?'/inquiry':f.action,{method:'POST',headers:local?{'Content-Type':'application/json'}:{Accept:'application/json'},body:local?JSON.stringify(Object.fromEntries(data)):data,signal:AbortSignal.timeout(20000)})
+ if(!r.ok)throw Error()
+ if(local)location.assign('/contact?received=local')
+ else setResult('success')
+}catch{btn.disabled=false;setResult(local?'localError':'error')}}}
       method="POST"
       className="space-y-5"
     >
+      <input type="hidden" name="ref" />
+      <label className="block text-sm">Buyer type<select className="block border p-3 w-full rounded-lg mt-2" name="buyer"><option>Distributor / wholesale</option><option>Equipment manufacturer / OEM</option><option>Other</option></select></label>
+      <div className="grid sm:grid-cols-2 gap-4">{[['country','Destination country'],['qty','Quantity (pieces)'],['spec','Depth / thickness (mm)'],['port','Port or delivery city']].map(([name,label])=><label className="text-sm" key={name}>{label}<input name={name} type={name==='qty'?'number':'text'} min="1" required={name==='country'} className="border rounded-lg p-3 mt-2 w-full"/></label>)}</div>
       <input type="hidden" name="_subject" value="New Inquiry from Hengwangyuan Website" />
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -99,14 +118,18 @@ function ContactForm() {
         />
       </div>
 
+      <input name="_gotcha" type="text" tabIndex={-1} autoComplete="off" hidden/>
+      <p className="text-xs text-gray-600">We use your details to respond to this inquiry. Please do not include payment details. <a className="underline" href="/privacy" target="_blank" rel="noreferrer">Privacy notice</a></p>
+      {result==='error'&&<p role="alert">We could not confirm receipt. Please email <a className="underline" href="mailto:gantian2718@gmail.com">gantian2718@gmail.com</a> or use WhatsApp.</p>}
+      {result==='localError'&&<p role="alert">Could not save to the local CRM.</p>}
       <button
-        type="submit"
+        type="submit" 
         className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gray-900 hover:bg-gray-800 text-white font-semibold px-8 py-3 rounded-lg transition-colors"
       >
         <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
         </svg>
-        Send Inquiry
+        {result==='sending'?'Sending…':'Send Inquiry'}
       </button>
     </form>
   );
@@ -175,8 +198,8 @@ export default function ContactPage() {
                       </svg>
                       <div>
                         <div className="font-medium text-gray-700">Email</div>
-                        <a href="mailto:gangtian2718@gmail.com" className="text-gray-500 hover:text-primary transition-colors">
-                          gangtian2718@gmail.com
+                        <a href="mailto:gantian2718@gmail.com" className="text-gray-500 hover:text-primary transition-colors">
+                          gantian2718@gmail.com
                         </a>
                       </div>
                     </div>
@@ -211,7 +234,7 @@ export default function ContactPage() {
                 {/* Instagram */}
                 <div className="border-t border-gray-100 pt-6">
                   <a
-                    href="https://instagram.com/恒旺源"
+                    href="https://instagram.com/hengwangyuan/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-medium px-4 py-2.5 rounded-lg transition-opacity hover:opacity-90 text-sm"

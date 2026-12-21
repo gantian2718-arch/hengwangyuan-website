@@ -24,7 +24,7 @@ export default function Header() {
             <div className="w-9 h-9 lg:w-10 lg:h-10 bg-black flex items-center justify-center rounded-sm">
               <span className="text-white font-bold text-sm lg:text-base">H</span>
             </div>
-            <div className="hidden sm:block">
+            <div className="block">
               <div className="text-sm lg:text-base font-bold tracking-tight text-gray-900 leading-tight">
                 HENGWANGYUAN
               </div>

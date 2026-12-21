@@ -20,22 +20,22 @@ export default function AboutPage() {
             <div className="lg:col-span-2">
               <div className="lg:sticky lg:top-24">
                 <div className="w-20 h-1 bg-primary mb-6" />
-                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Our Story</h2>
+                <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Our Story</h2><img className="w-full h-72 object-cover rounded-xl mt-6" src="/press.jpg" alt="Hydraulic presses on our shop floor"/>
                 <p className="text-gray-500">Founded in 2008 in Xingfu Town, Boxing County — the heart of China&apos;s stainless steel kitchen equipment industry.</p>
               </div>
             </div>
             <div className="lg:col-span-3 space-y-5 text-gray-600 leading-relaxed">
               <p>
-                <strong className="text-gray-900">HENGWANGYUAN Stretch Products Factory</strong> was established in 2008 in Xingfu Town, Boxing County, Binzhou City, Shandong Province — widely recognized as <strong className="text-gray-900">&ldquo;China&apos;s Kitchen Capital.&rdquo;</strong> For over two decades, we have specialized in one thing: precision deep-drawn stainless steel products for commercial kitchen equipment.
+                <strong className="text-gray-900">HENGWANGYUAN Stretch Products Factory</strong> was established in 2008 in Xingfu Town, Boxing County, Binzhou City, Shandong Province — widely recognized as <strong className="text-gray-900">&ldquo;China&apos;s Kitchen Capital.&rdquo;</strong> We have specialized in one thing: precision deep-drawn stainless steel products for commercial kitchen equipment.
               </p>
               <p>
-                Our 15-acre factory houses advanced hydraulic press lines ranging from 300 to 5,000 tons, supported by over 2,000 sets of custom stretching molds. This massive tooling library allows us to produce virtually any standard commercial kitchen plate configuration without additional mold costs for our clients.
+                Our factory houses advanced hydraulic press lines ranging from 300 to 5,000 tons, supported by over 2,000 sets of custom stretching molds. This massive tooling library allows us to produce virtually any standard commercial kitchen plate configuration without additional mold costs for our clients.
               </p>
               <p>
                 We were early adopters of robotic automation — introducing mechanical arms to our production lines over a decade ago. Today, a single production line operates with the efficiency of what previously required seven workers, while delivering tighter tolerances and consistent quality at every step.
               </p>
               <p>
-                Our core philosophy is simple: <strong className="text-gray-900">&ldquo;Sell by weight, not by promise.&rdquo;</strong> Every plate that leaves our factory is measured and verified. We source food-grade 304 stainless steel from premium southern Chinese mills and maintain strict thickness control — our steamer plate depth tolerance is held to 4.8mm precision, exceeding industry standards.
+                Please specify the grade, thickness and finished depth you need. We can check the drawing against available tooling before quoting.
               </p>
               <p>
                 From steamer trays and freezer bases to custom-shaped components, our products serve leading commercial kitchen brands across Malaysia, the Philippines, India, and beyond. With daily production capacity exceeding 10,000 units, we deliver consistent quality at competitive factory-direct pricing.
@@ -51,7 +51,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             {[
               { value: '2008', label: 'Established' },
-              { value: '15 Acres', label: 'Factory Size' },
+              { value: 'Boxing', label: 'Factory location' },
               { value: '10,000+', label: 'Daily Output' },
               { value: '10+', label: 'Export Countries' },
             ].map((fact) => (

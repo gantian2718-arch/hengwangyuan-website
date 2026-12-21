@@ -4,13 +4,14 @@ import { useState } from 'react';
 import { Product } from '@/types';
 
 const materialColors: Record<string, string> = {
+  Aluminum:'bg-slate-100 text-slate-800 border-slate-200',
   '201': 'bg-blue-100 text-blue-800 border-blue-200',
   '304': 'bg-amber-100 text-amber-800 border-amber-200',
   '410': 'bg-gray-100 text-gray-800 border-gray-200',
 };
 
 const materialLabels: Record<string, string> = {
-  '201': 'SS 201',
+  'Aluminum':'Aluminum', '201': 'SS 201',
   '304': 'SS 304',
   '410': 'SS 410',
 };
@@ -23,12 +24,12 @@ export default function ProductCard({ product }: { product: Product }) {
     <div className="group bg-white border border-gray-100 rounded-xl overflow-hidden hover:shadow-lg hover:border-gray-200 transition-all duration-300">
       {/* Image */}
       <div className="relative aspect-[4/3] bg-gray-50 overflow-hidden">
-        <img
+        <a href={`/products/${product.id}?grade=${selectedMaterial}`}><img
           src={currentImage}
           alt={product.name}
-          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+          className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
           loading="lazy"
-        />
+        /></a>
 
         {/* Type badge */}
         <div className="absolute top-3 left-3">
@@ -39,7 +40,7 @@ export default function ProductCard({ product }: { product: Product }) {
 
         {/* WhatsApp quick */}
         <a
-          href={`https://wa.me/8619015436877?text=Hi, I'm interested in ${encodeURIComponent(product.name)}`}
+          href={`https://wa.me/8619015436877?text=Hi, I'm interested in ${encodeURIComponent(product.name+' / '+materialLabels[selectedMaterial])}`}
           target="_blank"
           rel="noopener noreferrer"
           className="absolute bottom-3 right-3 w-9 h-9 bg-green-500 hover:bg-green-600 text-white rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 hover:scale-110 shadow-lg"
@@ -53,7 +54,7 @@ export default function ProductCard({ product }: { product: Product }) {
 
       {/* Info */}
       <div className="p-4 sm:p-5">
-        <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-1.5">{product.name}</h3>
+        <h3 className="text-sm sm:text-base font-semibold text-gray-900 mb-1.5"><a href={`/products/${product.id}?grade=${selectedMaterial}`}>{product.name} →</a></h3>
         <p className="text-xs text-gray-500 mb-3 line-clamp-2">{product.description}</p>
 
         {/* Material selector */}
@@ -76,7 +77,7 @@ export default function ProductCard({ product }: { product: Product }) {
         {/* Actions */}
         <div className="flex items-center gap-2 pt-2 border-t border-gray-100">
           <a
-            href={`/contact?product=${encodeURIComponent(product.name)}`}
+            href={`/contact?product=${encodeURIComponent(product.name+' / '+materialLabels[selectedMaterial])}`}
             className="flex-1 text-center text-xs sm:text-sm font-medium px-3 py-2 bg-gray-900 hover:bg-gray-800 text-white rounded-lg transition-colors"
           >
             Inquire Now

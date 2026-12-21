@@ -5,9 +5,8 @@ import { useSearchParams } from 'next/navigation';
 import { products, productCategories } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
 
-function ProductsContent() {
-  const searchParams = useSearchParams();
-  const initialCategory = searchParams.get('category') || 'all';
+function Filter(){const q=useSearchParams();return <ProductsContent key={q.toString()} initialCategory={productCategories.find(c=>c.slug===q.get('category'))?.slug||'all'}/> }
+function ProductsContent({initialCategory='all'}:{initialCategory?:string}) {
   const [activeCategory, setActiveCategory] = useState(initialCategory);
 
   const filteredProducts =
@@ -113,8 +112,8 @@ function ProductsContent() {
 
 export default function ProductsPage() {
   return (
-    <Suspense fallback={<div className="py-20 text-center text-gray-400">Loading products...</div>}>
-      <ProductsContent />
+    <Suspense fallback={<ProductsContent/>}>
+      <Filter />
     </Suspense>
   );
 }
