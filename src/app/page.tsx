@@ -1,6 +1,16 @@
 import Link from 'next/link';
 import { productCategories } from '@/data/products';
 
+export const metadata = {
+  alternates: {canonical: 'https://www.hengwangyuan.xyz/'},
+  openGraph: {
+    url: 'https://www.hengwangyuan.xyz/',
+    title: 'HENGWANGYUAN | Commercial Steamer Trays & Baking Pans',
+    description: 'Compare perforated and solid commercial trays from Hengwangyuan in Shandong, China.',
+    type: 'website', locale: 'en_US'
+  }
+};
+
 const strengths = [
   {
     icon: (

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title: "HENGWANGYUAN | Commercial Steamer Trays & Baking Pans",
   description:
     "Compare commercial steamer trays, perforated and solid stainless steel plates and aluminum baking trays from Hengwangyuan in Shandong, China.",
-  metadataBase:new URL('https://www.hengwangyuan.xyz'),alternates:{canonical:'/'},
+  metadataBase:new URL('https://www.hengwangyuan.xyz'),
   keywords: [
     "stainless steel plates",
     "commercial kitchen trays",

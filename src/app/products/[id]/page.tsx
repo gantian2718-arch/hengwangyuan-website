@@ -5,7 +5,7 @@ type Args={params:Promise<{id:string}>}
 export const generateStaticParams=()=>products.map(({id})=>({id}))
 export async function generateMetadata({params}:Args){
  const p=getProductById((await params).id);if(!p)notFound()
- return {title:p.name+' | Hengwangyuan',description:p.description,alternates:{canonical:'/products/'+p.id},openGraph:{title:p.name,description:p.description,images:[p.images[0].image]}}
+ return {title:p.name+' | Hengwangyuan',description:p.description,alternates:{canonical:'/products/'+p.id},openGraph:{url:'/products/'+p.id,title:p.name,description:p.description,images:[p.images[0].image]}}
 }
 export default async function Page({params}:Args){
  const p=getProductById((await params).id);if(!p)notFound()
