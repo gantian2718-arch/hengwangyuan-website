@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
 export const metadata: Metadata = {
+  verification: {google: '7WjsakGH41-5C7cYds0-l2pmkMcZepLlfk4y_8LvgB0'},
   title: "HENGWANGYUAN | Commercial Steamer Trays & Baking Pans",
   description:
     "Compare commercial steamer trays, perforated and solid stainless steel plates and aluminum baking trays from Hengwangyuan in Shandong, China.",
