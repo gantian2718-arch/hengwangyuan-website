@@ -6,7 +6,7 @@ export default function Detail({p}:{p:Product}){
  useEffect(()=>{const g=new URLSearchParams(location.search).get('grade');if(g&&p.materials.includes(g))set(g)},[p])
  const label=(g:string)=>g==='Aluminum'?g:'SS '+g
  const item=p.name+' / '+label(grade)+' ('+p.id+')'
- return <div className="max-w-6xl mx-auto px-6 py-10"><a href={'/products?category='+p.categoryId}>← {p.categoryName}</a>
+ return <div className="max-w-6xl mx-auto px-6 py-10"><a href={'/ranges/'+p.categoryId}>← {p.categoryName}</a>
  <div className="grid md:grid-cols-2 gap-10 mt-7 items-center">
  <img className="w-full aspect-[4/3] object-contain" src={p.images.find(i=>i.material===grade)?.image||p.images[0].image} alt={item}/>
  <div className="space-y-5"><p className="text-sm uppercase tracking-wide text-gray-500">{p.id}</p><h1 className="text-3xl font-bold">{p.name}</h1><p>{p.description}</p>

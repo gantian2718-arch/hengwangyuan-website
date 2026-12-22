@@ -18,6 +18,7 @@ export default function Guide(){
  {questions.map(([heading,answer],i)=><section className="mt-9" key={heading}>
  <h2 className="text-2xl font-semibold">{heading}</h2><p className="mt-3 leading-7">{answer}</p>
  {i===0&&<div className="mt-6 grid gap-3 sm:grid-cols-2">{products.filter(p=>['300x400-solid','300x400-perforated'].includes(p.id)).map(p=><Link key={p.id} className="rounded-xl border border-slate-200 p-4 hover:bg-slate-50" href={'/products/'+p.id}><img className="h-44 w-full object-contain" alt={p.name} src={p.images[0].image}/><strong>{p.name} →</strong></Link>)}</div>}
+ {i===1&&<Link className="block mt-3 underline" href="/measure-tray">Measure an existing tray and cabinet →</Link>}
  {i===1&&<div className="mt-6 rounded-xl bg-slate-50 p-5"><h3 className="font-bold">Compare catalog footprints</h3>{sizes.map(size=><div className="flex flex-wrap gap-3 border-b border-slate-200 py-3" key={size}><strong className="min-w-32">{size}</strong>{products.filter(p=>p.categoryId==='drawn-plates'&&p.dimensions===size).map(p=><Link key={p.id} className="underline underline-offset-4" href={'/products/'+p.id}>{p.name.replace(size,'').trim()}</Link>)}</div>)}</div>}
  </section>)}
  <Link className="mt-8 inline-block rounded-lg bg-gray-900 px-5 py-3 text-white" href="/contact?product=Commercial%20steamer%20tray">Request a tray quote →</Link>

@@ -8,7 +8,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 export const metadata: Metadata = {
   title: "HENGWANGYUAN | Commercial Steamer Trays & Baking Pans",
   description:
-    "Premium stainless steel commercial kitchen plates & trays. Deep-drawn, perforated, non-stick. SS 201/304/410. Exporting to 10+ countries since 2008. Based in Shandong, China.",
+    "Compare commercial steamer trays, perforated and solid stainless steel plates and aluminum baking trays from Hengwangyuan in Shandong, China.",
   metadataBase:new URL('https://www.hengwangyuan.xyz'),alternates:{canonical:'/'},
   keywords: [
     "stainless steel plates",

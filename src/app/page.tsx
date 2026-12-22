@@ -74,7 +74,7 @@ export default function HomePage() {
             {productCategories.map((cat) => (
               <Link
                 key={cat.id}
-                href={`/products?category=${cat.slug}`}
+                href={`/ranges/${cat.slug}`}
                 className="group bg-white p-6 sm:p-8 rounded-xl border border-gray-100 hover:border-primary/30 hover:shadow-md transition-all"
               >
                 <div className="w-12 h-12 bg-gray-900 text-primary rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
