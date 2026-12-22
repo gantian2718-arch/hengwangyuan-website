@@ -1,4 +1,4 @@
-export const metadata={title:'Inquiry privacy notice | Hengwangyuan',alternates:{canonical:'/privacy'}}
+export const metadata={description:'Learn how Hengwangyuan uses contact details, product requirements and messages submitted through its inquiry form for quotations and order follow-up.',title:'Inquiry privacy notice | Hengwangyuan',alternates:{canonical:'/privacy'}}
 export default function Privacy(){return <article className="max-w-3xl mx-auto px-6 py-16 space-y-6 text-gray-700 leading-7">
 <h1 className="text-4xl font-bold text-gray-900">Inquiry privacy notice</h1>
 <p>Hengwangyuan Stretch Products Factory in Boxing, Shandong, China uses the business contact details, destination, product requirements and messages you submit to respond, prepare quotations and follow up on orders.</p>
