@@ -4,7 +4,7 @@ export default function Footer() {
   return (
     <footer className="bg-gray-950 text-gray-300">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-3 mb-4">
@@ -17,8 +17,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-sm text-gray-400 leading-relaxed mt-4 max-w-xs">
-              Premium stainless steel stretch-formed products for commercial kitchens worldwide.
-              Precision manufacturing since 2008.
+              Commercial stainless steel steamer trays, drawn plates, and aluminum baking pans manufactured in Boxing County, Shandong, China.
             </p>
           </div>
 
@@ -28,9 +27,24 @@ export default function Footer() {
             <ul className="space-y-2.5">
               <li><Link href="/" className="text-sm text-gray-400 hover:text-primary transition-colors">Home</Link></li>
               <li><Link href="/products" className="text-sm text-gray-400 hover:text-primary transition-colors">Products</Link></li>
-              <li><Link href="/tray-guide" className="text-sm text-gray-400 hover:text-primary">Steamer tray buying guide</Link></li>
+              <li><Link href="/specs" className="text-sm text-gray-400 hover:text-primary transition-colors">Entity &amp; Spec Reference</Link></li>
               <li><Link href="/about" className="text-sm text-gray-400 hover:text-primary transition-colors">About Us</Link></li>
-              <li><Link href="/contact" className="text-sm text-gray-400 hover:text-primary transition-colors">Contact</Link></li><li><Link className="text-sm text-gray-400" href="/privacy">Privacy</Link></li>
+              <li><Link href="/contact" className="text-sm text-gray-400 hover:text-primary transition-colors">Contact</Link></li>
+              <li><Link href="/privacy" className="text-sm text-gray-400 hover:text-primary transition-colors">Privacy</Link></li>
+            </ul>
+          </div>
+
+          {/* Procurement Resources */}
+          <div>
+            <h4 className="text-white font-semibold mb-4">Procurement Guides</h4>
+            <ul className="space-y-2.5">
+              <li><Link href="/tray-guide" className="text-sm text-gray-400 hover:text-primary transition-colors">Steamer Tray Buying Guide</Link></li>
+              <li><Link href="/measure-tray" className="text-sm text-gray-400 hover:text-primary transition-colors">How to Measure a Tray</Link></li>
+              <li><Link href="/faq" className="text-sm text-gray-400 hover:text-primary transition-colors">Procurement FAQ</Link></li>
+              <li><Link href="/oem-custom" className="text-sm text-gray-400 hover:text-primary transition-colors">OEM &amp; Custom Trays</Link></li>
+              <li><Link href="/distributors" className="text-sm text-gray-400 hover:text-primary transition-colors">Wholesale &amp; Distributors</Link></li>
+              <li><Link href="/applications" className="text-sm text-gray-400 hover:text-primary transition-colors">Kitchen Applications</Link></li>
+              <li><Link href="/export-markets" className="text-sm text-gray-400 hover:text-primary transition-colors">Export &amp; Shipping Guide</Link></li>
             </ul>
           </div>
 
@@ -64,6 +78,7 @@ export default function Footer() {
                 href="https://wa.me/8619015436877"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Chat with Hengwangyuan on WhatsApp"
                 className="w-9 h-9 bg-green-600 hover:bg-green-500 rounded-md flex items-center justify-center transition-colors"
               >
                 <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
@@ -71,9 +86,10 @@ export default function Footer() {
                 </svg>
               </a>
               <a
-                href="https://instagram.com/hengwangyuan/"
+                href="https://www.instagram.com/hengwangyuan/"
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Follow Hengwangyuan on Instagram"
                 className="w-9 h-9 bg-pink-600 hover:bg-pink-500 rounded-md flex items-center justify-center transition-colors"
               >
                 <svg className="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">

@@ -11,6 +11,9 @@ export default function Header() {
   const navLinks = [
     { href: '/', label: 'Home' },
     { href: '/products', label: 'Products' },
+    { href: '/tray-guide', label: 'Buying Guide' },
+    { href: '/faq', label: 'FAQ' },
+    { href: '/specs', label: 'Specs' },
     { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
   ];

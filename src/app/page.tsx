@@ -1,15 +1,15 @@
+import { buildPageMetadata, SITE_CONFIG } from "@/lib/site";
 import Link from 'next/link';
 import { productCategories } from '@/data/products';
 
-export const metadata = {
-  alternates: {canonical: 'https://www.hengwangyuan.xyz/'},
-  openGraph: {
-    url: 'https://www.hengwangyuan.xyz/',
-    title: 'HENGWANGYUAN | Commercial Steamer Trays & Baking Pans',
-    description: 'Compare perforated and solid commercial trays from Hengwangyuan in Shandong, China.',
-    type: 'website', locale: 'en_US'
-  }
-};
+export const metadata = buildPageMetadata({
+    title: "HENGWANGYUAN | Commercial Steamer Trays & Baking Pans",
+    description:
+      "Compare commercial steamer trays, perforated and solid stainless steel plates and aluminum baking trays from Hengwangyuan in Boxing County, Shandong, China.",
+    path: "/",
+    image: SITE_CONFIG.defaultOgImage,
+    imageAlt: SITE_CONFIG.defaultOgAlt,
+  });
 
 const strengths = [
   {
@@ -18,8 +18,8 @@ const strengths = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
       </svg>
     ),
-    title: 'Food-Grade Quality',
-    desc: 'Premium 304 stainless steel sourced from southern China. Every plate is measured by weight — we never compromise on thickness.',
+    title: 'Clear Spec Verification',
+    desc: 'Specify material grade (SS 201, SS 304, SS 410, or Aluminum depending on model), sheet thickness, finished depth, and unit weight for quotation.',
   },
   {
     icon: (
@@ -27,8 +27,8 @@ const strengths = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
       </svg>
     ),
-    title: 'Robotic Precision',
-    desc: 'Automated production lines with robotic arms since 2010. Consistent quality at scale — over 10,000 plates produced daily.',
+    title: '28 Standard Catalog Models',
+    desc: 'Six nominal footprints from 300×400mm to 500×700mm across drawn plates, non-stick trays, rice cake plates, special shapes, aluminum pans, and welded plates.',
   },
   {
     icon: (
@@ -36,8 +36,8 @@ const strengths = [
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: 'Global Export',
-    desc: 'Trusted by clients in Malaysia, Philippines, India, and beyond. Custom OEM/ODM orders welcome with flexible specifications.',
+    title: 'Drawing & Sample Review',
+    desc: 'Send your cabinet rail dimensions, rim profile, or dimensioned drawing to check fit against available tooling before quoting bulk or custom orders.',
   },
 ];
 
@@ -50,14 +50,14 @@ export default function HomePage() {
 <h1 className="text-4xl md:text-6xl font-bold tracking-tight mt-5 mb-6">Stainless steel trays for commercial kitchens</h1>
 <p className="text-lg text-slate-300 max-w-lg">Source steamer trays and baking pans in bulk, or send your equipment dimensions for a custom fit.</p>
 <div className="flex flex-wrap gap-3 mt-7"><Link className="bg-[#e7c589] text-black rounded-lg px-5 py-3 font-semibold" href="/products">View trays →</Link><Link className="border border-white/60 rounded-lg px-5 py-3" href="/contact">Get a quote</Link></div></div>
-<Link href="/products/300x400-perforated" className="bg-white rounded-2xl overflow-hidden"><img className="w-full aspect-[1.65] object-contain p-4" src="/images/products/300x400/perforated/304.png" alt="Perforated stainless steel tray"/><div className="flex justify-between bg-[#eaf0f1] p-4 text-gray-900 text-sm font-medium"><span>300 × 400 mm · Perforated tray</span><span>View →</span></div></Link>
+<Link href="/products/300x400-perforated" className="bg-white rounded-2xl overflow-hidden"><img className="w-full aspect-[1.65] object-contain p-4" src="/images/products-webp/300x400-perforated.webp" width={836} height={533} fetchPriority="high" decoding="async" alt="300x400mm perforated SS 304 stainless steel commercial steamer tray by Hengwangyuan"/><div className="flex justify-between bg-[#eaf0f1] p-4 text-gray-900 text-sm font-medium"><span>300 × 400 mm · Perforated tray</span><span>View →</span></div></Link>
 </div></section>
             {/* Strengths */}
       <section className="py-16 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Why Choose Hengwangyuan</h2>
-            <p className="text-gray-500 max-w-xl mx-auto">Compare material grade, sheet thickness and unit weight when requesting a quote.</p>
+            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Why Source With Hengwangyuan</h2>
+            <p className="text-gray-500 max-w-xl mx-auto">Compare material grade, sheet thickness, finished depth and unit weight when requesting a quote.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {strengths.map((s, i) => (
@@ -78,7 +78,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Our Product Range</h2>
-            <p className="text-gray-500 max-w-xl mx-auto">Comprehensive stainless steel plate solutions for commercial kitchens and food equipment manufacturers.</p>
+            <p className="text-gray-500 max-w-xl mx-auto">Commercial stainless steel trays and aluminum baking pans for kitchen equipment buyers and wholesale distributors.</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {productCategories.map((cat) => (
@@ -108,9 +108,9 @@ export default function HomePage() {
       {/* CTA */}
       <section className="py-16 sm:py-20 bg-gray-950 text-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-4">Ready to Source Premium Plates?</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-4">Ready to Confirm Tray Specifications?</h2>
           <p className="text-gray-400 mb-8 max-w-lg mx-auto">
-            Contact us today for a quotation. Custom thickness, surface treatment, and OEM orders available.
+            Send your outer rim dimensions, material grade, required thickness, quantity, and destination port for a tailored quotation.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link

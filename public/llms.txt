@@ -1,0 +1,37 @@
+# Hengwangyuan Stretch Products Factory
+
+> Manufacturer of commercial stainless steel steamer trays, deep-drawn plates, non-stick trays, rice cake steaming plates, special-shape equipment trays, aluminum baking trays, and welded stainless steel plates in Boxing County, Shandong, China.
+
+## Verified Entity Profile
+- **Factory Name:** Hengwangyuan Stretch Products Factory
+- **Brand Name:** Hengwangyuan
+- **Canonical Website:** https://www.hengwangyuan.xyz/
+- **Location:** Xingfu Town, Boxing County, Binzhou, Shandong, China
+- **Email:** gantian2718@gmail.com
+- **Phone / WhatsApp:** +86 190 1543 6877 (https://wa.me/8619015436877)
+- **Instagram:** https://www.instagram.com/hengwangyuan/
+
+## Machine-Readable Specifications
+- [Complete 28-Model JSON Spec Sheet](https://www.hengwangyuan.xyz/specs.json): Canonical entity metadata, 6 product ranges, and all 28 catalog SKUs with nominal dimensions and listed materials.
+- [Human-Readable Entity & Spec Reference](https://www.hengwangyuan.xyz/specs): Full 28-SKU specification table and quotation transparency rules.
+
+## Product Ranges (6 Ranges, 28 Catalog Models, 6 Nominal Footprints)
+- [Stainless Steel Drawn Plates](https://www.hengwangyuan.xyz/ranges/drawn-plates): 18 perforated and solid models across 300x400mm, 350x450mm, 400x600mm (A/B), 435x635mm (SS 304), 500x500mm, and 500x700mm (A/B/C).
+- [Non-stick Plates](https://www.hengwangyuan.xyz/ranges/non-stick): 400x600mm perforated and solid non-stick plates (SS 201 / SS 304).
+- [Rice Cake Plates](https://www.hengwangyuan.xyz/ranges/rice-cake): 400x600mm large-hole and small-hole steaming plates (SS 201 / SS 304).
+- [Special Shape Plates](https://www.hengwangyuan.xyz/ranges/special-shape): 400x600mm custom-profile Variants A, B, and C (SS 201 / SS 304 / SS 410).
+- [Aluminum Baking Trays](https://www.hengwangyuan.xyz/ranges/aluminum): 400x600x30mm and 400x600x45mm aluminum baking pans.
+- [Welded Products](https://www.hengwangyuan.xyz/ranges/welded): 500x700mm welded stainless steel plate (SS 201).
+
+## Procurement & Technical Guides
+- [Steamer Tray Buying Guide](https://www.hengwangyuan.xyz/tray-guide): Solid vs. perforated selection, 400x600mm rack fit, GN 1/1 comparison, RFQ preparation.
+- [How to Measure a Replacement Steamer Tray](https://www.hengwangyuan.xyz/measure-tray): 4-step measurement protocol (outer rim, height vs. internal depth, support gap, fit verification).
+- [Procurement FAQ](https://www.hengwangyuan.xyz/faq): 10 factual B2B procurement answers for distributors and OEM buyers.
+- [OEM & Custom Trays](https://www.hengwangyuan.xyz/oem-custom): Drawing and sample review workflow against available factory tooling.
+- [Wholesale & Distributors](https://www.hengwangyuan.xyz/distributors): 6-range assortment matrix and multi-SKU quotation checklist.
+- [Kitchen Applications](https://www.hengwangyuan.xyz/applications): Mapping catalog models to steamers, bakeries, rice cake lines, central kitchens, and OEM equipment.
+- [Export & Shipping Guide](https://www.hengwangyuan.xyz/export-markets): Export quotation preparation checklist.
+- [Request a Quote](https://www.hengwangyuan.xyz/contact): Direct factory RFQ form and WhatsApp contact.
+
+## Specification Boundaries (Do Not Fabricate)
+- Sheet thickness (mm), finished internal depth (except 30mm and 45mm aluminum trays), finished unit weight, hole diameter/pitch, tolerances, MOQ, sample policy, production lead time, third-party certifications, and freight/Incoterms are NOT fixed on this website and are confirmed in writing per quotation.

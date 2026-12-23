@@ -234,7 +234,7 @@ export default function ContactPage() {
                 {/* Instagram */}
                 <div className="border-t border-gray-100 pt-6">
                   <a
-                    href="https://instagram.com/hengwangyuan/"
+                    href="https://www.instagram.com/hengwangyuan/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-gradient-to-r from-purple-500 to-pink-500 text-white font-medium px-4 py-2.5 rounded-lg transition-opacity hover:opacity-90 text-sm"

@@ -1,49 +1,65 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "./globals.css";
-import Tracking from '@/components/Tracking';
+import Tracking from "@/components/Tracking";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import {
+  SITE_CONFIG,
+  buildOrganizationAndWebsiteLd,
+  getActiveGa4Id,
+  getVerificationMetadata,
+  serializeJsonLd,
+} from "@/lib/site";
+
+const verification = getVerificationMetadata();
 
 export const metadata: Metadata = {
-  verification: {google: '7WjsakGH41-5C7cYds0-l2pmkMcZepLlfk4y_8LvgB0'},
-  title: "HENGWANGYUAN | Commercial Steamer Trays & Baking Pans",
-  description:
-    "Compare commercial steamer trays, perforated and solid stainless steel plates and aluminum baking trays from Hengwangyuan in Shandong, China.",
-  metadataBase:new URL('https://www.hengwangyuan.xyz'),
+  metadataBase: new URL(SITE_CONFIG.baseUrl),
+  ...(verification ? { verification } : {}),
   keywords: [
-    "stainless steel plates",
-    "commercial kitchen trays",
-    "steamer pans",
-    "deep drawn stainless steel",
-    "stretch formed products",
-    "China stainless steel factory",
+    "commercial steamer trays",
+    "stainless steel drawn plates",
+    "perforated steamer tray",
+    "400x600 stainless steel tray",
+    "aluminum baking tray",
+    "rice cake steaming tray",
     "Hengwangyuan",
   ],
-  openGraph: {
-    title: "HENGWANGYUAN | Commercial Steamer Trays & Baking Pans",
-    description:
-      "Premium stainless steel commercial kitchen plates & trays. Exporting worldwide since 2008.",
-    type: "website",
-    locale: "en_US",
-  },
 };
+
+const organizationAndWebsiteLd = buildOrganizationAndWebsiteLd();
 
 export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const ga4MeasurementId = getActiveGa4Id();
+
   return (
     <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col">
-        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
-          '@context':'https://schema.org','@type':'Organization','@id':'https://www.hengwangyuan.xyz/#organization',
-          name:'Hengwangyuan',url:'https://www.hengwangyuan.xyz/',email:'gantian2718@gmail.com',telephone:'+8619015436877',
-          sameAs:['https://www.instagram.com/hengwangyuan/'],
-          address:{'@type':'PostalAddress',streetAddress:'Xingfu Town, Boxing County',addressLocality:'Binzhou',addressRegion:'Shandong',addressCountry:'CN'}
-        })}}/>
-        <Header /><Tracking/>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: serializeJsonLd(organizationAndWebsiteLd),
+          }}
+        />
+        {ga4MeasurementId && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${ga4MeasurementId}`}
+              strategy="afterInteractive"
+            />
+            <Script id="ga4-init" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${ga4MeasurementId}',{anonymize_ip:true});`}
+            </Script>
+          </>
+        )}
+        <Header />
+        <Tracking />
         <main className="flex-1 pt-16 lg:pt-20">{children}</main>
         <Footer />
         <WhatsAppButton />

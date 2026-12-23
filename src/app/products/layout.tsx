@@ -1,2 +1,0 @@
-export const metadata={title:'Tray catalog | Hengwangyuan',description:'Compare perforated trays, baking pans and custom components.',alternates:{canonical:'/products'},openGraph:{url:'/products',title:'Tray catalog',description:'Compare perforated trays, baking pans and custom components.'}}
-export default function Layout({children}:{children:React.ReactNode}){return children}

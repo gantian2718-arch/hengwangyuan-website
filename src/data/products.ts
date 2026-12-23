@@ -1,7 +1,5 @@
 import { Product, ProductCategory } from '@/types';
 
-const BASE = '/images/products';
-
 export const products: Product[] = [
   // ===== Stainless Steel Drawn Plates =====
   // 300×400mm
@@ -14,9 +12,9 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/300x400/perforated/201.png` },
-      { material: '304', image: `${BASE}/300x400/perforated/304.png` },
-      { material: '410', image: `${BASE}/300x400/perforated/410.png` },
+      { material: '201', image: '/images/products-webp/300x400-perforated.webp', width: 836, height: 533 },
+      { material: '304', image: '/images/products-webp/300x400-perforated.webp', width: 836, height: 533 },
+      { material: '410', image: '/images/products-webp/300x400-perforated.webp', width: 836, height: 533 },
     ],
     description: 'Commercial grade stainless steel perforated plate, ideal for steamers and food service equipment.',
   },
@@ -29,9 +27,9 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/300x400/solid/201.png` },
-      { material: '304', image: `${BASE}/300x400/solid/304.png` },
-      { material: '410', image: `${BASE}/300x400/solid/410.png` },
+      { material: '201', image: '/images/products-webp/300x400-solid.webp', width: 893, height: 520 },
+      { material: '304', image: '/images/products-webp/300x400-solid.webp', width: 893, height: 520 },
+      { material: '410', image: '/images/products-webp/300x400-solid.webp', width: 893, height: 520 },
     ],
     description: 'Solid stainless steel drawn plate for commercial kitchen applications requiring a smooth surface.',
   },
@@ -46,9 +44,9 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/350x450/perforated/201.png` },
-      { material: '304', image: `${BASE}/350x450/perforated/304.png` },
-      { material: '410', image: `${BASE}/350x450/perforated/410.png` },
+      { material: '201', image: '/images/products-webp/350x450-perforated.webp', width: 870, height: 539 },
+      { material: '304', image: '/images/products-webp/350x450-perforated.webp', width: 870, height: 539 },
+      { material: '410', image: '/images/products-webp/350x450-perforated.webp', width: 870, height: 539 },
     ],
     description: 'Medium format perforated stainless steel plate for commercial steamers and food processing.',
   },
@@ -61,9 +59,9 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/350x450/solid/201.png` },
-      { material: '304', image: `${BASE}/350x450/solid/304.png` },
-      { material: '410', image: `${BASE}/350x450/solid/410.png` },
+      { material: '201', image: '/images/products-webp/350x450-solid.webp', width: 893, height: 520 },
+      { material: '304', image: '/images/products-webp/350x450-solid.webp', width: 893, height: 520 },
+      { material: '410', image: '/images/products-webp/350x450-solid.webp', width: 893, height: 520 },
     ],
     description: 'Solid drawn stainless steel plate, perfect for baking trays and food storage.',
   },
@@ -78,9 +76,9 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/400x600/standard/perforated/201_1.png` },
-      { material: '304', image: `${BASE}/400x600/standard/perforated/304_1.png` },
-      { material: '410', image: `${BASE}/400x600/standard/perforated/410_1.png` },
+      { material: '201', image: '/images/products-webp/400x600-perforated-1.webp', width: 541, height: 265 },
+      { material: '304', image: '/images/products-webp/400x600-perforated-1.webp', width: 541, height: 265 },
+      { material: '410', image: '/images/products-webp/400x600-perforated-1.webp', width: 541, height: 265 },
     ],
     description: 'Large format perforated stainless steel plate. Customizable thickness, ideal for industrial steamers.',
   },
@@ -93,9 +91,9 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/400x600/standard/perforated/201_2.png` },
-      { material: '304', image: `${BASE}/400x600/standard/perforated/304_2.png` },
-      { material: '410', image: `${BASE}/400x600/standard/perforated/410_2.png` },
+      { material: '201', image: '/images/products-webp/400x600-perforated-2.webp', width: 518, height: 245 },
+      { material: '304', image: '/images/products-webp/400x600-perforated-2.webp', width: 518, height: 245 },
+      { material: '410', image: '/images/products-webp/400x600-perforated-2.webp', width: 518, height: 245 },
     ],
     description: 'Large perforated plate variant. Different hole pattern configuration available.',
   },
@@ -108,9 +106,9 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/400x600/standard/solid/201_1.png` },
-      { material: '304', image: `${BASE}/400x600/standard/solid/304_1.png` },
-      { material: '410', image: `${BASE}/400x600/standard/solid/410_1.png` },
+      { material: '201', image: '/images/products-webp/400x600-solid-1.webp', width: 536, height: 252 },
+      { material: '304', image: '/images/products-webp/400x600-solid-1.webp', width: 536, height: 252 },
+      { material: '410', image: '/images/products-webp/400x600-solid-1.webp', width: 536, height: 252 },
     ],
     description: 'Large solid drawn stainless steel plate for commercial kitchen equipment.',
   },
@@ -123,9 +121,9 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/400x600/standard/solid/201_2.png` },
-      { material: '304', image: `${BASE}/400x600/standard/solid/304_2.png` },
-      { material: '410', image: `${BASE}/400x600/standard/solid/410_2.png` },
+      { material: '201', image: '/images/products-webp/400x600-solid-2.webp', width: 540, height: 260 },
+      { material: '304', image: '/images/products-webp/400x600-solid-2.webp', width: 540, height: 260 },
+      { material: '410', image: '/images/products-webp/400x600-solid-2.webp', width: 540, height: 260 },
     ],
     description: 'Solid plate variant. Heavy-duty construction for demanding commercial use.',
   },
@@ -140,9 +138,9 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['304'],
     images: [
-      { material: '304', image: `${BASE}/435x635/perforated/304.png` },
+      { material: '304', image: '/images/products-webp/435x635-perforated.webp', width: 611, height: 430 },
     ],
-    description: 'Extra-large perforated plate in food-grade 304 stainless steel. Premium quality for professional kitchens.',
+    description: 'Extra-large perforated plate in SS 304 stainless steel for commercial kitchen steamers.',
   },
   {
     id: '435x635-solid',
@@ -153,9 +151,9 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['304'],
     images: [
-      { material: '304', image: `${BASE}/435x635/solid/304.png` },
+      { material: '304', image: '/images/products-webp/435x635-solid.webp', width: 606, height: 425 },
     ],
-    description: 'Extra-large solid plate in food-grade 304 stainless steel. Ideal for large-capacity steamers.',
+    description: 'Extra-large solid plate in SS 304 stainless steel for large-capacity commercial steamers.',
   },
 
   // 500×500mm
@@ -168,9 +166,9 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/500x500/perforated/201.png` },
-      { material: '304', image: `${BASE}/500x500/perforated/304.png` },
-      { material: '410', image: `${BASE}/500x500/perforated/410.png` },
+      { material: '201', image: '/images/products-webp/500x500-perforated.webp', width: 720, height: 733 },
+      { material: '304', image: '/images/products-webp/500x500-perforated.webp', width: 720, height: 733 },
+      { material: '410', image: '/images/products-webp/500x500-perforated.webp', width: 720, height: 733 },
     ],
     description: 'Square format perforated plate. Uniform hole distribution for even steam circulation.',
   },
@@ -183,9 +181,9 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/500x500/solid/201.png` },
-      { material: '304', image: `${BASE}/500x500/solid/304.png` },
-      { material: '410', image: `${BASE}/500x500/solid/410.png` },
+      { material: '201', image: '/images/products-webp/500x500-solid.webp', width: 724, height: 737 },
+      { material: '304', image: '/images/products-webp/500x500-solid.webp', width: 724, height: 737 },
+      { material: '410', image: '/images/products-webp/500x500-solid.webp', width: 724, height: 737 },
     ],
     description: 'Square solid plate, versatile for baking, storage, and food preparation.',
   },
@@ -200,8 +198,8 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/500x700/drawn/perforated/201_1.png` },
-      { material: '304', image: `${BASE}/500x700/drawn/perforated/304_1.png` },
+      { material: '201', image: '/images/products-webp/500x700-perforated-1.webp', width: 675, height: 448 },
+      { material: '304', image: '/images/products-webp/500x700-perforated-1.webp', width: 675, height: 448 },
     ],
     description: 'Our largest perforated plate. Designed for high-volume commercial steamer cabinets.',
   },
@@ -214,8 +212,8 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/500x700/drawn/perforated/201_2.png` },
-      { material: '304', image: `${BASE}/500x700/drawn/perforated/304_2.png` },
+      { material: '201', image: '/images/products-webp/500x700-perforated-2.webp', width: 673, height: 492 },
+      { material: '304', image: '/images/products-webp/500x700-perforated-2.webp', width: 673, height: 492 },
     ],
     description: 'Perforated plate variant. Optimized hole pattern for maximum steam flow.',
   },
@@ -228,8 +226,8 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/500x700/drawn/perforated/201_3.png` },
-      { material: '304', image: `${BASE}/500x700/drawn/perforated/304_3.png` },
+      { material: '201', image: '/images/products-webp/500x700-perforated-3.webp', width: 924, height: 435 },
+      { material: '304', image: '/images/products-webp/500x700-perforated-3.webp', width: 924, height: 435 },
     ],
     description: 'Perforated plate variant. Heavy-duty, ideal for industrial food processing.',
   },
@@ -242,8 +240,8 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/500x700/drawn/solid/201_1.png` },
-      { material: '304', image: `${BASE}/500x700/drawn/solid/304_1.png` },
+      { material: '201', image: '/images/products-webp/500x700-solid-1.webp', width: 675, height: 445 },
+      { material: '304', image: '/images/products-webp/500x700-solid-1.webp', width: 675, height: 445 },
     ],
     description: 'XL solid plate for large commercial kitchen equipment and food storage systems.',
   },
@@ -256,8 +254,8 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/500x700/drawn/solid/201_2.png` },
-      { material: '304', image: `${BASE}/500x700/drawn/solid/304_2.png` },
+      { material: '201', image: '/images/products-webp/500x700-solid-2.webp', width: 645, height: 459 },
+      { material: '304', image: '/images/products-webp/500x700-solid-2.webp', width: 645, height: 459 },
     ],
     description: 'Solid plate variant. Engineered for maximum durability in commercial environments.',
   },
@@ -270,8 +268,8 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/500x700/drawn/solid/201_3.png` },
-      { material: '304', image: `${BASE}/500x700/drawn/solid/304_3.png` },
+      { material: '201', image: '/images/products-webp/500x700-solid-3.webp', width: 947, height: 441 },
+      { material: '304', image: '/images/products-webp/500x700-solid-3.webp', width: 947, height: 441 },
     ],
     description: 'Solid plate variant. Premium deep-drawn construction for professional use.',
   },
@@ -286,8 +284,8 @@ export const products: Product[] = [
     type: 'Perforated',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/non-stick/non-stick-plates/perforated/201.png` },
-      { material: '304', image: `${BASE}/non-stick/non-stick-plates/perforated/304.png` },
+      { material: '201', image: '/images/products-webp/nonstick-perforated.webp', width: 810, height: 534 },
+      { material: '304', image: '/images/products-webp/nonstick-perforated.webp', width: 810, height: 534 },
     ],
     description: 'Non-stick coated perforated plate. Easy release surface, perfect for sticky foods and easy cleaning.',
   },
@@ -300,8 +298,8 @@ export const products: Product[] = [
     type: 'Solid',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/non-stick/non-stick-plates/solid/201.png` },
-      { material: '304', image: `${BASE}/non-stick/non-stick-plates/solid/304.png` },
+      { material: '201', image: '/images/products-webp/nonstick-solid.webp', width: 801, height: 534 },
+      { material: '304', image: '/images/products-webp/nonstick-solid.webp', width: 801, height: 534 },
     ],
     description: 'Non-stick coated solid plate. Premium non-stick surface for baking and roasting applications.',
   },
@@ -316,8 +314,8 @@ export const products: Product[] = [
     type: 'Large Hole',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/non-stick/rice-cake/large-hole/201.png` },
-      { material: '304', image: `${BASE}/non-stick/rice-cake/large-hole/304.png` },
+      { material: '201', image: '/images/products-webp/ricecake-large-hole.webp', width: 829, height: 553 },
+      { material: '304', image: '/images/products-webp/ricecake-large-hole.webp', width: 829, height: 553 },
     ],
     description: 'Specialized plate for rice cake (tteok) steaming. Large hole pattern for optimal steam circulation.',
   },
@@ -330,8 +328,8 @@ export const products: Product[] = [
     type: 'Small Hole',
     materials: ['201', '304'],
     images: [
-      { material: '201', image: `${BASE}/non-stick/rice-cake/small-hole/201.png` },
-      { material: '304', image: `${BASE}/non-stick/rice-cake/small-hole/304.png` },
+      { material: '201', image: '/images/products-webp/ricecake-small-hole.webp', width: 828, height: 552 },
+      { material: '304', image: '/images/products-webp/ricecake-small-hole.webp', width: 828, height: 552 },
     ],
     description: 'Rice cake plate with fine hole pattern. Prevents small food particles from falling through.',
   },
@@ -346,9 +344,9 @@ export const products: Product[] = [
     type: 'Special Shape',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/400x600/special-shape/201_1.png` },
-      { material: '304', image: `${BASE}/400x600/special-shape/304_1.png` },
-      { material: '410', image: `${BASE}/400x600/special-shape/410_1.png` },
+      { material: '201', image: '/images/products-webp/special-shape-1.webp', width: 951, height: 428 },
+      { material: '304', image: '/images/products-webp/special-shape-1.webp', width: 951, height: 428 },
+      { material: '410', image: '/images/products-webp/special-shape-1.webp', width: 951, height: 428 },
     ],
     description: 'Custom-shaped stainless steel plate. Made to order for specialized kitchen equipment.',
   },
@@ -361,9 +359,9 @@ export const products: Product[] = [
     type: 'Special Shape',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/400x600/special-shape/201_2.png` },
-      { material: '304', image: `${BASE}/400x600/special-shape/304_2.png` },
-      { material: '410', image: `${BASE}/400x600/special-shape/410_2.png` },
+      { material: '201', image: '/images/products-webp/special-shape-2.webp', width: 1200, height: 789 },
+      { material: '304', image: '/images/products-webp/special-shape-2.webp', width: 1200, height: 789 },
+      { material: '410', image: '/images/products-webp/special-shape-2.webp', width: 1200, height: 789 },
     ],
     description: 'Custom-shaped plate variant. OEM/ODM available for your specific requirements.',
   },
@@ -376,9 +374,9 @@ export const products: Product[] = [
     type: 'Special Shape',
     materials: ['201', '304', '410'],
     images: [
-      { material: '201', image: `${BASE}/400x600/special-shape/201_3.png` },
-      { material: '304', image: `${BASE}/400x600/special-shape/304_3.png` },
-      { material: '410', image: `${BASE}/400x600/special-shape/410_3.png` },
+      { material: '201', image: '/images/products-webp/special-shape-3.webp', width: 638, height: 431 },
+      { material: '304', image: '/images/products-webp/special-shape-3.webp', width: 638, height: 431 },
+      { material: '410', image: '/images/products-webp/special-shape-3.webp', width: 638, height: 431 },
     ],
     description: 'Custom-shaped plate variant. Custom molds available for volume orders.',
   },
@@ -393,7 +391,7 @@ export const products: Product[] = [
     type: 'Aluminum',
     materials: ['Aluminum'],
     images: [
-      { material: 'Aluminum', image: `${BASE}/400x600/aluminum-baking/201_1.png` },
+      { material: 'Aluminum', image: '/images/products-webp/aluminum-baking-1.webp', width: 1031, height: 385 },
     ],
     description: 'Lightweight aluminum baking tray. 30mm depth. Excellent heat conductivity for even baking.',
   },
@@ -406,7 +404,7 @@ export const products: Product[] = [
     type: 'Aluminum',
     materials: ['Aluminum'],
     images: [
-      { material: 'Aluminum', image: `${BASE}/400x600/aluminum-baking/201_2.png` },
+      { material: 'Aluminum', image: '/images/products-webp/aluminum-baking-2.webp', width: 998, height: 382 },
     ],
     description: 'Deep aluminum baking tray. 45mm depth. Perfect for roasting and high-volume baking.',
   },
@@ -421,7 +419,7 @@ export const products: Product[] = [
     type: 'Welded',
     materials: ['201'],
     images: [
-      { material: '201', image: `${BASE}/500x700/welded/201.png` },
+      { material: '201', image: '/images/products-webp/welded-500x700.webp', width: 578, height: 406 },
     ],
     description: 'Heavy-duty welded stainless steel plate. Reinforced corners for maximum structural integrity.',
   },

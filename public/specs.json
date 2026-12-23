@@ -1,0 +1,524 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-22",
+  "entity": {
+    "factory_name": "Hengwangyuan Stretch Products Factory",
+    "brand_name": "Hengwangyuan",
+    "canonical_url": "https://www.hengwangyuan.xyz/",
+    "email": "gantian2718@gmail.com",
+    "telephone": "+8619015436877",
+    "whatsapp_url": "https://wa.me/8619015436877",
+    "instagram_url": "https://www.instagram.com/hengwangyuan/",
+    "address": {
+      "street_address": "Xingfu Town, Boxing County",
+      "locality": "Binzhou",
+      "region": "Shandong",
+      "country": "CN",
+      "display": "Xingfu Town, Boxing County, Binzhou, Shandong, China"
+    }
+  },
+  "catalog_summary": {
+    "total_ranges": 6,
+    "total_models": 28,
+    "nominal_footprints": [
+      "300×400mm",
+      "350×450mm",
+      "400×600mm",
+      "435×635mm",
+      "500×500mm",
+      "500×700mm"
+    ],
+    "listed_materials": [
+      "SS 201",
+      "SS 304",
+      "SS 410",
+      "Aluminum"
+    ]
+  },
+  "ranges": [
+    {
+      "id": "drawn-plates",
+      "slug": "drawn-plates",
+      "name": "Stainless Steel Drawn Plates",
+      "url": "https://www.hengwangyuan.xyz/ranges/drawn-plates",
+      "model_count": 18
+    },
+    {
+      "id": "non-stick",
+      "slug": "non-stick",
+      "name": "Non-stick Plates",
+      "url": "https://www.hengwangyuan.xyz/ranges/non-stick",
+      "model_count": 2
+    },
+    {
+      "id": "rice-cake",
+      "slug": "rice-cake",
+      "name": "Rice Cake Plates",
+      "url": "https://www.hengwangyuan.xyz/ranges/rice-cake",
+      "model_count": 2
+    },
+    {
+      "id": "special-shape",
+      "slug": "special-shape",
+      "name": "Special Shape Plates",
+      "url": "https://www.hengwangyuan.xyz/ranges/special-shape",
+      "model_count": 3
+    },
+    {
+      "id": "aluminum",
+      "slug": "aluminum",
+      "name": "Aluminum Baking Trays",
+      "url": "https://www.hengwangyuan.xyz/ranges/aluminum",
+      "model_count": 2
+    },
+    {
+      "id": "welded",
+      "slug": "welded",
+      "name": "Welded Products",
+      "url": "https://www.hengwangyuan.xyz/ranges/welded",
+      "model_count": 1
+    }
+  ],
+  "products": [
+    {
+      "id": "300x400-perforated",
+      "name": "300×400mm Perforated Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "300×400mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/300x400-perforated",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/300x400-perforated.webp",
+      "description": "Commercial grade stainless steel perforated plate, ideal for steamers and food service equipment."
+    },
+    {
+      "id": "300x400-solid",
+      "name": "300×400mm Solid Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "300×400mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/300x400-solid",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/300x400-solid.webp",
+      "description": "Solid stainless steel drawn plate for commercial kitchen applications requiring a smooth surface."
+    },
+    {
+      "id": "350x450-perforated",
+      "name": "350×450mm Perforated Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "350×450mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/350x450-perforated",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/350x450-perforated.webp",
+      "description": "Medium format perforated stainless steel plate for commercial steamers and food processing."
+    },
+    {
+      "id": "350x450-solid",
+      "name": "350×450mm Solid Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "350×450mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/350x450-solid",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/350x450-solid.webp",
+      "description": "Solid drawn stainless steel plate, perfect for baking trays and food storage."
+    },
+    {
+      "id": "400x600-perforated-1",
+      "name": "400×600mm Perforated Plate A",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/400x600-perforated-1",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/400x600-perforated-1.webp",
+      "description": "Large format perforated stainless steel plate. Customizable thickness, ideal for industrial steamers."
+    },
+    {
+      "id": "400x600-perforated-2",
+      "name": "400×600mm Perforated Plate B",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/400x600-perforated-2",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/400x600-perforated-2.webp",
+      "description": "Large perforated plate variant. Different hole pattern configuration available."
+    },
+    {
+      "id": "400x600-solid-1",
+      "name": "400×600mm Solid Plate A",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/400x600-solid-1",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/400x600-solid-1.webp",
+      "description": "Large solid drawn stainless steel plate for commercial kitchen equipment."
+    },
+    {
+      "id": "400x600-solid-2",
+      "name": "400×600mm Solid Plate B",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/400x600-solid-2",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/400x600-solid-2.webp",
+      "description": "Solid plate variant. Heavy-duty construction for demanding commercial use."
+    },
+    {
+      "id": "435x635-perforated",
+      "name": "435×635mm Perforated Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "435×635mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/435x635-perforated",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/435x635-perforated.webp",
+      "description": "Extra-large perforated plate in SS 304 stainless steel for commercial kitchen steamers."
+    },
+    {
+      "id": "435x635-solid",
+      "name": "435×635mm Solid Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "435×635mm",
+      "type": "Solid",
+      "materials": [
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/435x635-solid",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/435x635-solid.webp",
+      "description": "Extra-large solid plate in SS 304 stainless steel for large-capacity commercial steamers."
+    },
+    {
+      "id": "500x500-perforated",
+      "name": "500×500mm Perforated Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×500mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x500-perforated",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x500-perforated.webp",
+      "description": "Square format perforated plate. Uniform hole distribution for even steam circulation."
+    },
+    {
+      "id": "500x500-solid",
+      "name": "500×500mm Solid Plate",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×500mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x500-solid",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x500-solid.webp",
+      "description": "Square solid plate, versatile for baking, storage, and food preparation."
+    },
+    {
+      "id": "500x700-perforated-1",
+      "name": "500×700mm Perforated Plate A",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×700mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x700-perforated-1",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x700-perforated-1.webp",
+      "description": "Our largest perforated plate. Designed for high-volume commercial steamer cabinets."
+    },
+    {
+      "id": "500x700-perforated-2",
+      "name": "500×700mm Perforated Plate B",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×700mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x700-perforated-2",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x700-perforated-2.webp",
+      "description": "Perforated plate variant. Optimized hole pattern for maximum steam flow."
+    },
+    {
+      "id": "500x700-perforated-3",
+      "name": "500×700mm Perforated Plate C",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×700mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x700-perforated-3",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x700-perforated-3.webp",
+      "description": "Perforated plate variant. Heavy-duty, ideal for industrial food processing."
+    },
+    {
+      "id": "500x700-solid-1",
+      "name": "500×700mm Solid Plate A",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×700mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x700-solid-1",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x700-solid-1.webp",
+      "description": "XL solid plate for large commercial kitchen equipment and food storage systems."
+    },
+    {
+      "id": "500x700-solid-2",
+      "name": "500×700mm Solid Plate B",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×700mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x700-solid-2",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x700-solid-2.webp",
+      "description": "Solid plate variant. Engineered for maximum durability in commercial environments."
+    },
+    {
+      "id": "500x700-solid-3",
+      "name": "500×700mm Solid Plate C",
+      "category_id": "drawn-plates",
+      "category_name": "Stainless Steel Drawn Plates",
+      "nominal_dimensions": "500×700mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/500x700-solid-3",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/500x700-solid-3.webp",
+      "description": "Solid plate variant. Premium deep-drawn construction for professional use."
+    },
+    {
+      "id": "nonstick-perforated",
+      "name": "400×600mm Non-stick Perforated Plate",
+      "category_id": "non-stick",
+      "category_name": "Non-stick Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Perforated",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/nonstick-perforated",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/nonstick-perforated.webp",
+      "description": "Non-stick coated perforated plate. Easy release surface, perfect for sticky foods and easy cleaning."
+    },
+    {
+      "id": "nonstick-solid",
+      "name": "400×600mm Non-stick Solid Plate",
+      "category_id": "non-stick",
+      "category_name": "Non-stick Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Solid",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/nonstick-solid",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/nonstick-solid.webp",
+      "description": "Non-stick coated solid plate. Premium non-stick surface for baking and roasting applications."
+    },
+    {
+      "id": "ricecake-large-hole",
+      "name": "400×600mm Rice Cake Plate — Large Hole",
+      "category_id": "rice-cake",
+      "category_name": "Rice Cake Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Large Hole",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/ricecake-large-hole",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/ricecake-large-hole.webp",
+      "description": "Specialized plate for rice cake (tteok) steaming. Large hole pattern for optimal steam circulation."
+    },
+    {
+      "id": "ricecake-small-hole",
+      "name": "400×600mm Rice Cake Plate — Small Hole",
+      "category_id": "rice-cake",
+      "category_name": "Rice Cake Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Small Hole",
+      "materials": [
+        "SS 201",
+        "SS 304"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/ricecake-small-hole",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/ricecake-small-hole.webp",
+      "description": "Rice cake plate with fine hole pattern. Prevents small food particles from falling through."
+    },
+    {
+      "id": "special-shape-1",
+      "name": "400×600mm Special Shape Plate A",
+      "category_id": "special-shape",
+      "category_name": "Special Shape Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Special Shape",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/special-shape-1",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/special-shape-1.webp",
+      "description": "Custom-shaped stainless steel plate. Made to order for specialized kitchen equipment."
+    },
+    {
+      "id": "special-shape-2",
+      "name": "400×600mm Special Shape Plate B",
+      "category_id": "special-shape",
+      "category_name": "Special Shape Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Special Shape",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/special-shape-2",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/special-shape-2.webp",
+      "description": "Custom-shaped plate variant. OEM/ODM available for your specific requirements."
+    },
+    {
+      "id": "special-shape-3",
+      "name": "400×600mm Special Shape Plate C",
+      "category_id": "special-shape",
+      "category_name": "Special Shape Plates",
+      "nominal_dimensions": "400×600mm",
+      "type": "Special Shape",
+      "materials": [
+        "SS 201",
+        "SS 304",
+        "SS 410"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/special-shape-3",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/special-shape-3.webp",
+      "description": "Custom-shaped plate variant. Custom molds available for volume orders."
+    },
+    {
+      "id": "aluminum-baking-1",
+      "name": "400×600×30mm Aluminum Baking Tray",
+      "category_id": "aluminum",
+      "category_name": "Aluminum Baking Trays",
+      "nominal_dimensions": "400×600mm",
+      "type": "Aluminum",
+      "materials": [
+        "Aluminum"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/aluminum-baking-1",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/aluminum-baking-1.webp",
+      "description": "Lightweight aluminum baking tray. 30mm depth. Excellent heat conductivity for even baking."
+    },
+    {
+      "id": "aluminum-baking-2",
+      "name": "400×600×45mm Aluminum Baking Tray",
+      "category_id": "aluminum",
+      "category_name": "Aluminum Baking Trays",
+      "nominal_dimensions": "400×600mm",
+      "type": "Aluminum",
+      "materials": [
+        "Aluminum"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/aluminum-baking-2",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/aluminum-baking-2.webp",
+      "description": "Deep aluminum baking tray. 45mm depth. Perfect for roasting and high-volume baking."
+    },
+    {
+      "id": "welded-500x700",
+      "name": "500×700mm Welded Plate",
+      "category_id": "welded",
+      "category_name": "Welded Products",
+      "nominal_dimensions": "500×700mm",
+      "type": "Welded",
+      "materials": [
+        "SS 201"
+      ],
+      "url": "https://www.hengwangyuan.xyz/products/welded-500x700",
+      "image_url": "https://www.hengwangyuan.xyz/images/products-webp/welded-500x700.webp",
+      "description": "Heavy-duty welded stainless steel plate. Reinforced corners for maximum structural integrity."
+    }
+  ],
+  "confirmed_per_quotation": [
+    "sheet_thickness_mm",
+    "finished_internal_depth_mm (except 30mm and 45mm aluminum baking trays)",
+    "finished_unit_weight_g",
+    "hole_diameter_and_pitch_mm",
+    "dimensional_tolerances",
+    "moq",
+    "sample_fee_and_lead_time",
+    "production_lead_time",
+    "material_test_certificates_and_third_party_certifications",
+    "packing_and_incoterms"
+  ]
+}
